@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: 109a650266ecccf4798ae17afc0ba6f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4214196779988800547
+    second: stage2blockmatome_0
+  - first:
+      213: -6733085440741216345
+    second: stage2blockmatome_1
+  - first:
+      213: -8936129674816862495
+    second: stage2blockmatome_2
+  - first:
+      213: 2298171387552110604
+    second: stage2blockmatome_3
+  - first:
+      213: 6833688770894716732
+    second: stage2blockmatome_4
+  - first:
+      213: -186884758166134884
+    second: stage2blockmatome_5
+  - first:
+      213: 4736123212928419145
+    second: stage2blockmatome_6
+  - first:
+      213: 3465692385773532352
+    second: stage2blockmatome_7
+  - first:
+      213: -967825040261937219
+    second: stage2blockmatome_8
+  - first:
+      213: 6374370044718829787
+    second: stage2blockmatome_9
+  - first:
+      213: -4816920894207404021
+    second: stage2blockmatome_10
+  - first:
+      213: -5987302228349101659
+    second: stage2blockmatome_11
+  - first:
+      213: 4563258432145549693
+    second: stage2blockmatome_12
+  - first:
+      213: -4000635378420133066
+    second: stage2blockmatome_13
+  - first:
+      213: 5442131543430419133
+    second: stage2blockmatome_14
+  - first:
+      213: 4871306413821177645
+    second: stage2blockmatome_15
+  - first:
+      213: -4038593449666730709
+    second: stage2blockmatome_16
+  - first:
+      213: 1576747339632177727
+    second: stage2blockmatome_17
+  - first:
+      213: -7387446934872472075
+    second: stage2blockmatome_18
+  - first:
+      213: 5300071429265112936
+    second: stage2blockmatome_19
+  - first:
+      213: -2325493476045976759
+    second: stage2blockmatome_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stage2blockmatome_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 814
+        width: 704
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb2c2b3b5a2485c0800000000000000
+      internalID: -4214196779988800547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_1
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 814
+        width: 360
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afe34e07764f82a0800000000000000
+      internalID: -6733085440741216345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_2
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 814
+        width: 196
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6c6b9086d7cf380800000000000000
+      internalID: -8936129674816862495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_3
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 814
+        width: 156
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08920463beb4ef10800000000000000
+      internalID: 2298171387552110604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_4
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 490
+        width: 240
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f51ce0bb326de50800000000000000
+      internalID: 6833688770894716732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_5
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 494
+        width: 264
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f92977d4d086df0800000000000000
+      internalID: -186884758166134884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_6
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 494
+        width: 328
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945841718f61ab140800000000000000
+      internalID: 4736123212928419145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_7
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 494
+        width: 296
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4bec2ecdc981030800000000000000
+      internalID: 3465692385773532352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_8
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 494
+        width: 248
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7857ee0489192f0800000000000000
+      internalID: -967825040261937219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_9
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 242
+        width: 212
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd05b5668cf467850800000000000000
+      internalID: 6374370044718829787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_10
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 238
+        width: 204
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b085c95c7fbd62db0800000000000000
+      internalID: -4816920894207404021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_11
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 238
+        width: 312
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9d85c6854d8eca0800000000000000
+      internalID: -5987302228349101659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_12
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 238
+        width: 252
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79675aed53f35f30800000000000000
+      internalID: 4563258432145549693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_13
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 343
+        width: 39
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6335861d153ea78c0800000000000000
+      internalID: -4000635378420133066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_14
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 238
+        width: 228
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db25e1b1ec5568b40800000000000000
+      internalID: 5442131543430419133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_15
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 238
+        width: 132
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fa4e3cf5b5a9340800000000000000
+      internalID: 4871306413821177645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_16
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 74
+        width: 300
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b252568a7a804f7c0800000000000000
+      internalID: -4038593449666730709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_17
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 74
+        width: 280
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f327157f95bb1e510800000000000000
+      internalID: 1576747339632177727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_18
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 78
+        width: 168
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5c0e137248a7990800000000000000
+      internalID: -7387446934872472075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_19
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 76
+        width: 148
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f3b8942e2ad8940800000000000000
+      internalID: 5300071429265112936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage2blockmatome_20
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 90
+        width: 112
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b8ac821003abfd0800000000000000
+      internalID: -2325493476045976759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      stage2blockmatome_0: -4214196779988800547
+      stage2blockmatome_1: -6733085440741216345
+      stage2blockmatome_10: -4816920894207404021
+      stage2blockmatome_11: -5987302228349101659
+      stage2blockmatome_12: 4563258432145549693
+      stage2blockmatome_13: -4000635378420133066
+      stage2blockmatome_14: 5442131543430419133
+      stage2blockmatome_15: 4871306413821177645
+      stage2blockmatome_16: -4038593449666730709
+      stage2blockmatome_17: 1576747339632177727
+      stage2blockmatome_18: -7387446934872472075
+      stage2blockmatome_19: 5300071429265112936
+      stage2blockmatome_2: -8936129674816862495
+      stage2blockmatome_20: -2325493476045976759
+      stage2blockmatome_3: 2298171387552110604
+      stage2blockmatome_4: 6833688770894716732
+      stage2blockmatome_5: -186884758166134884
+      stage2blockmatome_6: 4736123212928419145
+      stage2blockmatome_7: 3465692385773532352
+      stage2blockmatome_8: -967825040261937219
+      stage2blockmatome_9: 6374370044718829787
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

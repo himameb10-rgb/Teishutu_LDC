@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: 5cba73857b066d64b9576ea6c16fd5c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5585749956438608505
+    second: stage3matome (1)_0
+  - first:
+      213: -461133026124638908
+    second: stage3matome (1)_1
+  - first:
+      213: 9194342784235877666
+    second: stage3matome (1)_2
+  - first:
+      213: -2671931961893632699
+    second: stage3matome (1)_3
+  - first:
+      213: 3872414344640350185
+    second: stage3matome (1)_4
+  - first:
+      213: -7057305932468136312
+    second: stage3matome (1)_5
+  - first:
+      213: 8803112295191112396
+    second: stage3matome (1)_6
+  - first:
+      213: -6719448147233374942
+    second: stage3matome (1)_7
+  - first:
+      213: 4151115201310874016
+    second: stage3matome (1)_8
+  - first:
+      213: -4929602109928416875
+    second: stage3matome (1)_9
+  - first:
+      213: 9113061829341069567
+    second: stage3matome (1)_10
+  - first:
+      213: -5092114166169804977
+    second: stage3matome (1)_11
+  - first:
+      213: -5889747072923036744
+    second: stage3matome (1)_12
+  - first:
+      213: -7412966112447285339
+    second: stage3matome (1)_13
+  - first:
+      213: 2760821012804315541
+    second: stage3matome (1)_14
+  - first:
+      213: -2577011547025172620
+    second: stage3matome (1)_15
+  - first:
+      213: 7719838408463768844
+    second: stage3matome (1)_16
+  - first:
+      213: 6384440391849434501
+    second: stage3matome (1)_17
+  - first:
+      213: 6239954339173555741
+    second: stage3matome (1)_18
+  - first:
+      213: 307928963304492135
+    second: stage3matome (1)_19
+  - first:
+      213: -1171311329907220946
+    second: stage3matome (1)_20
+  - first:
+      213: 2789554367006964528
+    second: stage3matome (1)_21
+  - first:
+      213: -8768906177826359871
+    second: stage3matome (1)_22
+  - first:
+      213: 1704701037008453799
+    second: stage3matome (1)_23
+  - first:
+      213: 1349061696125045141
+    second: stage3matome (1)_24
+  - first:
+      213: 1610540027875236189
+    second: stage3matome (1)_25
+  - first:
+      213: 5278451876187107473
+    second: stage3matome (1)_26
+  - first:
+      213: -253591084953316566
+    second: stage3matome (1)_27
+  - first:
+      213: 4521918430989664513
+    second: stage3matome (1)_28
+  - first:
+      213: -4787216859690217462
+    second: stage3matome (1)_29
+  - first:
+      213: -7088601378012495071
+    second: stage3matome (1)_30
+  - first:
+      213: -5007267274464692641
+    second: stage3matome (1)_31
+  - first:
+      213: -2884634146146411354
+    second: stage3matome (1)_32
+  - first:
+      213: 79217971054896261
+    second: stage3matome (1)_33
+  - first:
+      213: -4470534488804607016
+    second: stage3matome (1)_34
+  - first:
+      213: -5492207197147438296
+    second: stage3matome (1)_35
+  - first:
+      213: 9193260417413918090
+    second: stage3matome (1)_36
+  - first:
+      213: -4376683954653489124
+    second: stage3matome (1)_37
+  - first:
+      213: 6620627572566890094
+    second: stage3matome (1)_38
+  - first:
+      213: 2064756747585773087
+    second: stage3matome (1)_39
+  - first:
+      213: -4773244276294469525
+    second: stage3matome (1)_40
+  - first:
+      213: -7629578274377553528
+    second: stage3matome (1)_41
+  - first:
+      213: 169729927900422228
+    second: stage3matome (1)_42
+  - first:
+      213: -1873511042835898833
+    second: stage3matome (1)_43
+  - first:
+      213: -491998912551059020
+    second: stage3matome (1)_44
+  - first:
+      213: -4729682248979966404
+    second: stage3matome (1)_45
+  - first:
+      213: -672240134278979092
+    second: stage3matome (1)_46
+  - first:
+      213: 5071120167619668030
+    second: stage3matome (1)_47
+  - first:
+      213: 451321178328209212
+    second: stage3matome (1)_48
+  - first:
+      213: -4467432485717780425
+    second: stage3matome (1)_49
+  - first:
+      213: 1475261019242718126
+    second: stage3matome (1)_50
+  - first:
+      213: -8620244859581035974
+    second: stage3matome (1)_51
+  - first:
+      213: -2321447087611480460
+    second: stage3matome (1)_52
+  - first:
+      213: 1050823488916944735
+    second: stage3matome (1)_53
+  - first:
+      213: -3093171337317405709
+    second: stage3matome (1)_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stage3matome (1)_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 800
+        width: 238
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785b25a520e6b72b0800000000000000
+      internalID: -5585749956438608505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_1
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 801
+        width: 310
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445d3a7b4f9b999f0800000000000000
+      internalID: -461133026124638908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_2
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 802
+        width: 166
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2253e8d6c0ed89f70800000000000000
+      internalID: 9194342784235877666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_3
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 803
+        width: 95
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545415389046bead0800000000000000
+      internalID: -2671931961893632699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_4
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 803
+        width: 87
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e74a6b54549db530800000000000000
+      internalID: 3872414344640350185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_5
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 766
+        width: 180
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886daf745a96f0e90800000000000000
+      internalID: -7057305932468136312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_6
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 827
+        width: 202
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca6db8ddffea2a70800000000000000
+      internalID: 8803112295191112396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_7
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 804
+        width: 81
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d7f71e289bfb2a0800000000000000
+      internalID: -6719448147233374942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 666
+        width: 305
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9dbd33849bb9930800000000000000
+      internalID: 4151115201310874016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_9
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 661
+        width: 262
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59953b9cff8869bb0800000000000000
+      internalID: -4929602109928416875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_10
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 663
+        width: 122
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0cb026379187e70800000000000000
+      internalID: 9113061829341069567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_11
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 665
+        width: 97
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fd6b1252d2559b0800000000000000
+      internalID: -5092114166169804977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_12
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 659
+        width: 193
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3968d0e3a634ea0800000000000000
+      internalID: -5889747072923036744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_13
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 660
+        width: 109
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a73297a89adf1990800000000000000
+      internalID: -7412966112447285339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_14
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 666
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599a2ac6518605620800000000000000
+      internalID: 2760821012804315541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_15
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 649
+        width: 148
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4771c7dc6ad9c3cd0800000000000000
+      internalID: -2577011547025172620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_16
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 396
+        width: 224
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d56eb8120622b60800000000000000
+      internalID: 7719838408463768844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_17
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 396
+        width: 156
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d57ddc5b61a9850800000000000000
+      internalID: 6384440391849434501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_18
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 395
+        width: 86
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ed8192965c89650800000000000000
+      internalID: 6239954339173555741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_19
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 396
+        width: 66
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c81d9b2cbf54400800000000000000
+      internalID: 307928963304492135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_20
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 396
+        width: 62
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e5d732d8aaebfe0800000000000000
+      internalID: -1171311329907220946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_21
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 396
+        width: 149
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03bf617caec76b620800000000000000
+      internalID: 2789554367006964528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_22
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 396
+        width: 260
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c57ee97a469e4680800000000000000
+      internalID: -8768906177826359871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_23
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 397
+        width: 158
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0012faf8058a710800000000000000
+      internalID: 1704701037008453799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_24
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 399
+        width: 126
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5998e990774d8b210800000000000000
+      internalID: 1349061696125045141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_25
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 190
+        width: 181
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d591d025f99c95610800000000000000
+      internalID: 1610540027875236189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_26
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 264
+        width: 72
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1907024d304d04940800000000000000
+      internalID: 5278451876187107473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_27
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 215
+        width: 67
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23d62770401b7cf0800000000000000
+      internalID: -253591084953316566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_28
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 191
+        width: 343
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1014e66dad411ce30800000000000000
+      internalID: 4521918430989664513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_29
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 197
+        width: 57
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00576f31a3609db0800000000000000
+      internalID: -4787216859690217462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_30
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 197
+        width: 57
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123883d8a9a30ad90800000000000000
+      internalID: -7088601378012495071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_31
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 196
+        width: 147
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56f71a81fc928ab0800000000000000
+      internalID: -5007267274464692641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_32
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 197
+        width: 99
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac1bfb0788b7f7d0800000000000000
+      internalID: -2884634146146411354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_33
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 197
+        width: 68
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584ed803350791100800000000000000
+      internalID: 79217971054896261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_34
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 195
+        width: 133
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db3bae719875f1c0800000000000000
+      internalID: -4470534488804607016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_35
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 170
+        width: 67
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823ee2537a2c7c3b0800000000000000
+      internalID: -5492207197147438296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_36
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 41
+        width: 85
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8dad9344a5059f70800000000000000
+      internalID: 9193260417413918090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_37
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 55
+        width: 115
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c181ab4c125e243c0800000000000000
+      internalID: -4376683954653489124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_38
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 55
+        width: 100
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66910d13b131eb50800000000000000
+      internalID: 6620627572566890094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_39
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 55
+        width: 67
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ed077825d77ac10800000000000000
+      internalID: 2064756747585773087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_40
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 94
+        width: 61
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b683d45de9702cdb0800000000000000
+      internalID: -4773244276294469525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_41
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 61
+        width: 40
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88920b19bfa4e1690800000000000000
+      internalID: -7629578274377553528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_42
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 37
+        width: 40
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450e14c58700b5200800000000000000
+      internalID: 169729927900422228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_43
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 34
+        width: 50
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e9ef002a3fff5e0800000000000000
+      internalID: -1873511042835898833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_44
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 112
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1048388911c29f0800000000000000
+      internalID: -491998912551059020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_45
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 98
+        width: 56
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c361411bd0bcc5eb0800000000000000
+      internalID: -4729682248979966404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_46
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 34
+        width: 105
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce16a88d829bba6f0800000000000000
+      internalID: -672240134278979092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_47
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 34
+        width: 69
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e382a4cacec306640800000000000000
+      internalID: 5071120167619668030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_48
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 41
+        width: 84
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c371dd1783a634600800000000000000
+      internalID: 451321178328209212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_49
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 39
+        width: 134
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73850ced2dd7002c0800000000000000
+      internalID: -4467432485717780425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_50
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 45
+        width: 56
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea361faa41e297410800000000000000
+      internalID: 1475261019242718126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_51
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 46
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a09c3e8fcbe5880800000000000000
+      internalID: -8620244859581035974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_52
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 41
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4767d026c2098cfd0800000000000000
+      internalID: -2321447087611480460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_53
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 41
+        width: 56
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57f78a4566459e00800000000000000
+      internalID: 1050823488916944735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage3matome (1)_54
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 39
+        width: 70
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fba6c99e09d215d0800000000000000
+      internalID: -3093171337317405709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      stage3matome (1)_0: -5585749956438608505
+      stage3matome (1)_1: -461133026124638908
+      stage3matome (1)_10: 9113061829341069567
+      stage3matome (1)_11: -5092114166169804977
+      stage3matome (1)_12: -5889747072923036744
+      stage3matome (1)_13: -7412966112447285339
+      stage3matome (1)_14: 2760821012804315541
+      stage3matome (1)_15: -2577011547025172620
+      stage3matome (1)_16: 7719838408463768844
+      stage3matome (1)_17: 6384440391849434501
+      stage3matome (1)_18: 6239954339173555741
+      stage3matome (1)_19: 307928963304492135
+      stage3matome (1)_2: 9194342784235877666
+      stage3matome (1)_20: -1171311329907220946
+      stage3matome (1)_21: 2789554367006964528
+      stage3matome (1)_22: -8768906177826359871
+      stage3matome (1)_23: 1704701037008453799
+      stage3matome (1)_24: 1349061696125045141
+      stage3matome (1)_25: 1610540027875236189
+      stage3matome (1)_26: 5278451876187107473
+      stage3matome (1)_27: -253591084953316566
+      stage3matome (1)_28: 4521918430989664513
+      stage3matome (1)_29: -4787216859690217462
+      stage3matome (1)_3: -2671931961893632699
+      stage3matome (1)_30: -7088601378012495071
+      stage3matome (1)_31: -5007267274464692641
+      stage3matome (1)_32: -2884634146146411354
+      stage3matome (1)_33: 79217971054896261
+      stage3matome (1)_34: -4470534488804607016
+      stage3matome (1)_35: -5492207197147438296
+      stage3matome (1)_36: 9193260417413918090
+      stage3matome (1)_37: -4376683954653489124
+      stage3matome (1)_38: 6620627572566890094
+      stage3matome (1)_39: 2064756747585773087
+      stage3matome (1)_4: 3872414344640350185
+      stage3matome (1)_40: -4773244276294469525
+      stage3matome (1)_41: -7629578274377553528
+      stage3matome (1)_42: 169729927900422228
+      stage3matome (1)_43: -1873511042835898833
+      stage3matome (1)_44: -491998912551059020
+      stage3matome (1)_45: -4729682248979966404
+      stage3matome (1)_46: -672240134278979092
+      stage3matome (1)_47: 5071120167619668030
+      stage3matome (1)_48: 451321178328209212
+      stage3matome (1)_49: -4467432485717780425
+      stage3matome (1)_5: -7057305932468136312
+      stage3matome (1)_50: 1475261019242718126
+      stage3matome (1)_51: -8620244859581035974
+      stage3matome (1)_52: -2321447087611480460
+      stage3matome (1)_53: 1050823488916944735
+      stage3matome (1)_54: -3093171337317405709
+      stage3matome (1)_6: 8803112295191112396
+      stage3matome (1)_7: -6719448147233374942
+      stage3matome (1)_8: 4151115201310874016
+      stage3matome (1)_9: -4929602109928416875
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

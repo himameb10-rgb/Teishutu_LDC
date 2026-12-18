@@ -1,0 +1,1284 @@
+fileFormatVersion: 2
+guid: f20c7c4e1ce23ab41b035980d234ecfe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4093184326068047075
+    second: sirowaku_0
+  - first:
+      213: -3130870793256966048
+    second: sirowaku_1
+  - first:
+      213: 50989427968575817
+    second: sirowaku_2
+  - first:
+      213: 5295494520730656781
+    second: sirowaku_3
+  - first:
+      213: -4638923039675288197
+    second: sirowaku_4
+  - first:
+      213: 5674420549652734833
+    second: sirowaku_5
+  - first:
+      213: -4378334716420452730
+    second: sirowaku_6
+  - first:
+      213: -5518616018448208423
+    second: sirowaku_7
+  - first:
+      213: 1839764304329260429
+    second: sirowaku_8
+  - first:
+      213: -2434697405421835288
+    second: sirowaku_9
+  - first:
+      213: 4172394917197584000
+    second: sirowaku_10
+  - first:
+      213: -4006646275762298467
+    second: sirowaku_11
+  - first:
+      213: -2972083842014821247
+    second: sirowaku_12
+  - first:
+      213: -6030440223965175258
+    second: sirowaku_13
+  - first:
+      213: -8201637051969453529
+    second: sirowaku_14
+  - first:
+      213: -2134840441132803309
+    second: sirowaku_15
+  - first:
+      213: 2888023630398023669
+    second: sirowaku_16
+  - first:
+      213: -6029399576766619802
+    second: sirowaku_17
+  - first:
+      213: 5634868997877787717
+    second: sirowaku_18
+  - first:
+      213: -1405625973632376254
+    second: sirowaku_19
+  - first:
+      213: 8037446043286003150
+    second: sirowaku_20
+  - first:
+      213: -5582252464689657673
+    second: sirowaku_21
+  - first:
+      213: -6970647094704449958
+    second: sirowaku_22
+  - first:
+      213: -681357125097680742
+    second: sirowaku_23
+  - first:
+      213: 7154265202911433918
+    second: sirowaku_24
+  - first:
+      213: 3323083694981094651
+    second: sirowaku_25
+  - first:
+      213: 1946494615666499656
+    second: sirowaku_26
+  - first:
+      213: -6963354193232296839
+    second: sirowaku_27
+  - first:
+      213: -3341131523303989247
+    second: sirowaku_28
+  - first:
+      213: 7303080287735322802
+    second: sirowaku_29
+  - first:
+      213: 5733876504724005720
+    second: sirowaku_30
+  - first:
+      213: -1297919072263263375
+    second: sirowaku_31
+  - first:
+      213: 4474705762208923682
+    second: sirowaku_32
+  - first:
+      213: -855923818302904067
+    second: sirowaku_33
+  - first:
+      213: 4980533001427945605
+    second: sirowaku_34
+  - first:
+      213: 6203482795654402282
+    second: sirowaku_35
+  - first:
+      213: 8092062040020939319
+    second: sirowaku_36
+  - first:
+      213: -2468206527056337942
+    second: sirowaku_37
+  - first:
+      213: 7439669987179655092
+    second: sirowaku_38
+  - first:
+      213: -2305103660215567160
+    second: sirowaku_39
+  - first:
+      213: -1021942382943720470
+    second: sirowaku_40
+  - first:
+      213: 8836391167142734171
+    second: sirowaku_41
+  - first:
+      213: -4549577036611730178
+    second: sirowaku_42
+  - first:
+      213: -8875416886073972068
+    second: sirowaku_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sirowaku_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 732
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec8b7b3579edc830800000000000000
+      internalID: 4093184326068047075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 748
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068e5420a99ec84d0800000000000000
+      internalID: -3130870793256966048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_2
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 748
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9490e555d9625b000800000000000000
+      internalID: 50989427968575817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_3
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 748
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00ad2ab5306d7940800000000000000
+      internalID: 5295494520730656781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_4
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 748
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7577cfc21c3f9fb0800000000000000
+      internalID: -4638923039675288197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_5
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 748
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1736a30fc679fbe40800000000000000
+      internalID: 5674420549652734833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_6
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 748
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e8ff7d5c70d33c0800000000000000
+      internalID: -4378334716420452730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_7
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 748
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd2d9858ffe963b0800000000000000
+      internalID: -5518616018448208423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_8
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 748
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d3df523e7288910800000000000000
+      internalID: 1839764304329260429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_9
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 748
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb244efb97363ed0800000000000000
+      internalID: -2434697405421835288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_10
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 748
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0861536221357e930800000000000000
+      internalID: 4172394917197584000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_11
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 732
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91eb88b0788568c0800000000000000
+      internalID: -4006646275762298467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 668
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18447021e7901c6d0800000000000000
+      internalID: -2972083842014821247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_13
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 668
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622245321929f4ca0800000000000000
+      internalID: -6030440223965175258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 604
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722cdac2e8eed2e80800000000000000
+      internalID: -8201637051969453529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_15
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 604
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b142efde58f52e0800000000000000
+      internalID: -2134840441132803309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 540
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7eec0c032541820800000000000000
+      internalID: 2888023630398023669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_17
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 540
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f5fe1b705435ca0800000000000000
+      internalID: -6029399576766619802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 476
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ced5eaf73133e40800000000000000
+      internalID: 5634868997877787717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_19
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 476
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2426492df963e7ce0800000000000000
+      internalID: -1405625973632376254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 412
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd5e67979eba8f60800000000000000
+      internalID: 8037446043286003150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_21
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 412
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8cf9b95fad782b0800000000000000
+      internalID: -5582252464689657673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 316
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5658814669434f90800000000000000
+      internalID: -6970647094704449958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_23
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 316
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a901f510e455b86f0800000000000000
+      internalID: -681357125097680742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 252
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb459701c4e094360800000000000000
+      internalID: 7154265202911433918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_25
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 252
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc9d3e9307fd1e20800000000000000
+      internalID: 3323083694981094651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 188
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840230c3a86530b10800000000000000
+      internalID: 1946494615666499656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_27
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 188
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974892331423d5f90800000000000000
+      internalID: -6963354193232296839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 124
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1002b95e49ae1a1d0800000000000000
+      internalID: -3341131523303989247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_29
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 124
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b81f9c04d0c95560800000000000000
+      internalID: 7303080287735322802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 60
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853680a3d42d29f40800000000000000
+      internalID: 5733876504724005720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_31
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 60
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b2b8efa7ddcfde0800000000000000
+      internalID: -1297919072263263375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2204bd6ce29591e30800000000000000
+      internalID: 4474705762208923682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_33
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 0
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8624772d52f14f0800000000000000
+      internalID: -855923818302904067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_34
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588093670686e1540800000000000000
+      internalID: 4980533001427945605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_35
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 0
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae05a353cb2371650800000000000000
+      internalID: 6203482795654402282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_36
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 0
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732fed34d87cc4070800000000000000
+      internalID: 8092062040020939319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_37
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 0
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3a182ad3b2fbdd0800000000000000
+      internalID: -2468206527056337942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_38
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 0
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf6affaf640f3760800000000000000
+      internalID: 7439669987179655092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_39
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 0
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccf56a1f60a200e0800000000000000
+      internalID: -2305103660215567160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_40
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 0
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb29b331d451d1f0800000000000000
+      internalID: -1021942382943720470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_41
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 0
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5921f503fa21aa70800000000000000
+      internalID: 8836391167142734171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_42
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 0
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4cb763ac7acd0c0800000000000000
+      internalID: -4549577036611730178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_43
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 0
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9aae08bd5f24d480800000000000000
+      internalID: -8875416886073972068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sirowaku_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 768
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 074f4b1c948e3434190459a42ec41de8
+      internalID: -1618469178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0461c25ae4028804a97a9d017137d290
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sirowaku_0: 4093184326068047075
+      sirowaku_1: -3130870793256966048
+      sirowaku_10: 4172394917197584000
+      sirowaku_11: -4006646275762298467
+      sirowaku_12: -2972083842014821247
+      sirowaku_13: -6030440223965175258
+      sirowaku_14: -8201637051969453529
+      sirowaku_15: -2134840441132803309
+      sirowaku_16: 2888023630398023669
+      sirowaku_17: -6029399576766619802
+      sirowaku_18: 5634868997877787717
+      sirowaku_19: -1405625973632376254
+      sirowaku_2: 50989427968575817
+      sirowaku_20: 8037446043286003150
+      sirowaku_21: -5582252464689657673
+      sirowaku_22: -6970647094704449958
+      sirowaku_23: -681357125097680742
+      sirowaku_24: 7154265202911433918
+      sirowaku_25: 3323083694981094651
+      sirowaku_26: 1946494615666499656
+      sirowaku_27: -6963354193232296839
+      sirowaku_28: -3341131523303989247
+      sirowaku_29: 7303080287735322802
+      sirowaku_3: 5295494520730656781
+      sirowaku_30: 5733876504724005720
+      sirowaku_31: -1297919072263263375
+      sirowaku_32: 4474705762208923682
+      sirowaku_33: -855923818302904067
+      sirowaku_34: 4980533001427945605
+      sirowaku_35: 6203482795654402282
+      sirowaku_36: 8092062040020939319
+      sirowaku_37: -2468206527056337942
+      sirowaku_38: 7439669987179655092
+      sirowaku_39: -2305103660215567160
+      sirowaku_4: -4638923039675288197
+      sirowaku_40: -1021942382943720470
+      sirowaku_41: 8836391167142734171
+      sirowaku_42: -4549577036611730178
+      sirowaku_43: -8875416886073972068
+      sirowaku_44: -1618469178
+      sirowaku_5: 5674420549652734833
+      sirowaku_6: -4378334716420452730
+      sirowaku_7: -5518616018448208423
+      sirowaku_8: 1839764304329260429
+      sirowaku_9: -2434697405421835288
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
